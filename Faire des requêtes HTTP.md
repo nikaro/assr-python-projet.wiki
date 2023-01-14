@@ -14,7 +14,8 @@ travailler nativement avec JSON.
 ## urllib
 
 Si on veut utiliser la bibliothèque standard de Python, on peut utiliser
-`urllib` et `json`.
+[`urllib`](https://docs.python.org/fr/3/library/urllib.html) et 
+[`json`](https://docs.python.org/fr/3/library/json.html).
 
 ```python
 import json
@@ -35,7 +36,8 @@ print(data[0]["htlm_url"])
 ## httpx
 
 Si on veut se faciliter la vie, surtout quand on commence à faire des choses
-plus compliqués, on peut utiliser la bibliothèque tierce HTTPX.
+plus compliqués, on peut utiliser la bibliothèque tierce
+[HTTPX](https://www.python-httpx.org).
 
 ```python
 import httpx
