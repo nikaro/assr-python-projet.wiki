@@ -1,5 +1,7 @@
 # Les bibliothèques Python
 
+<link rel="canonical" href="https://blog.karolak.fr/2022/12/22/python-lib/" />
+
 En Python, comme dans la plupart des langages de programmation, il est possible
 d'utiliser des "bibliothèques". On parle aussi le "library" (en anglais), "lib"
 en abgrégé, et "librairie" en franglais. Ces bibliotheques sont des programmes
