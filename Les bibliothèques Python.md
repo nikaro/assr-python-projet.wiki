@@ -1,5 +1,3 @@
-# Les bibliothèques Python
-
 En Python, comme dans la plupart des langages de programmation, il est possible
 d'utiliser des "bibliothèques". On parle aussi le "library" (en anglais), "lib"
 en abgrégé, et "librairie" en franglais. Ces bibliotheques sont des programmes
