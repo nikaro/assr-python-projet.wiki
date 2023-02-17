@@ -1,7 +1,7 @@
 Imaginons que nous voulions faire une requête vers l'API publique de GitHub,
 sur l'URL suivante : `https://api.github.com/users/<user>/repos`
 
-Dans un premier temps on peu tester avec `curl` pour voir à quoi ressemble
+Dans un premier temps on peut tester avec `curl` pour voir à quoi ressemble
 le résultat :
 
 ```shell
